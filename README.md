@@ -24,6 +24,9 @@ A real-time streaming ETL pipeline built with **Apache Kafka**, **Python**, and 
       ▼
 [Discord Channel Alert]
 ```
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b3eef8d8-53f9-4c9e-bd32-7cc40b68d2cb" alt="Discord Fraud Alert" width="343" height="424">
+</p>
 
 ### Components
 * **Kafka Cluster (Docker Compose):** 3 Kafka brokers (`localhost:9092`, `9093`, `9094`) with a `kafka-init` container that automatically provisions topics and partitions on startup.
